@@ -2,15 +2,27 @@
 
 A Claude Code skill: a checklist of low-risk visual design defaults (colour, contrast, typography, spacing, depth) adapted from Anthony Hobday's *"Visual design rules you can safely follow every time"*.
 
-## Usage
+## Install
 
-Install via the Skills CLI:
+With the Skills CLI:
 
 ```bash
 npx skills add moumine9/safe-visual-design-rules@safe-visual-design-rules
 ```
 
-Or reference it in your Claude Code plugin config.
+Add `-g` to install it for every project rather than the current one.
+
+By hand, copy the skill folder into Claude Code's skills directory, then start a new session:
+
+```bash
+git clone https://github.com/moumine9/safe-visual-design-rules.git
+# every project
+cp -R safe-visual-design-rules/skills/safe-visual-design-rules ~/.claude/skills/
+# or one project
+cp -R safe-visual-design-rules/skills/safe-visual-design-rules <your-project>/.claude/skills/
+```
+
+The repository has no `.claude-plugin/` manifest, so it is not installed with `/plugin install`.
 
 ## What it does
 
@@ -23,6 +35,10 @@ Covers:
 - Depth and surfaces
 - A full review checklist
 
-## Source
+## Source and attribution
 
-Anthony Hobday — https://anthonyhobday.com/sideprojects/saferules/
+The rules come from Anthony Hobday's *Visual design rules you can safely follow every time*:
+https://anthonyhobday.com/sideprojects/saferules/. The skill paraphrases them and adds its own grouping, how-to-use
+notes and review checklist; the original illustrates the rules with visual examples, so read it there too. This
+project is not affiliated with or endorsed by Anthony Hobday. If you redistribute the skill, keep this credit and the
+link, which also appear at the top of `SKILL.md`.
