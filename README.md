@@ -17,9 +17,9 @@ By hand, copy the skill folder into Claude Code's skills directory, then start a
 ```bash
 git clone https://github.com/moumine9/safe-visual-design-rules.git
 # every project
-cp -R safe-visual-design-rules/skills/safe-visual-design-rules ~/.claude/skills/
+mkdir -p ~/.claude/skills/safe-visual-design-rules && cp -R safe-visual-design-rules/skills/safe-visual-design-rules/. ~/.claude/skills/safe-visual-design-rules/
 # or one project
-cp -R safe-visual-design-rules/skills/safe-visual-design-rules <your-project>/.claude/skills/
+mkdir -p <your-project>/.claude/skills/safe-visual-design-rules && cp -R safe-visual-design-rules/skills/safe-visual-design-rules/. <your-project>/.claude/skills/safe-visual-design-rules/
 ```
 
 The repository has no `.claude-plugin/` manifest, so it is not installed with `/plugin install`.
